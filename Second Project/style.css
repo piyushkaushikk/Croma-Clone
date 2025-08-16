@@ -1,0 +1,682 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    background-color: black;
+    
+}
+.navbar{
+    height: 70px;
+    width: 1488px;
+    color: white;
+    background-color: #000000;
+    display: flex;
+    
+    
+}
+.nav-logo{
+    height: 50px;
+    width: 1dvh;
+    color: white;
+
+}
+.logo{
+    background-image: url("croma\ logo.jpg");
+    background-size: cover;
+    height:50px;
+    width: 80px;
+    margin-left: 50px;
+   
+   
+   
+}
+.nav-menu{
+    color: white;
+    display: flex;
+    align-items: center;
+   
+    
+    
+}
+.menu-icon{
+    color: white;
+    margin-left: 250px;
+    display: flex;
+    margin-right: 16px;
+    background-color: white;
+
+    
+    
+}
+.nav-box1{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.nav-search{
+    display: flex;
+    margin: 0px 0px 0px 70px;
+    height: 55px;
+    position: relative;
+    color: white;
+
+}
+.search{
+    width: 300px;
+    border-radius: 8px;
+    border: 1px solid;
+    font-size: 14px;
+    padding: 10px 40px 10px 15px;
+    
+    background-color: white;
+    
+}
+.search-icon {
+    position: absolute;
+    right: 10px; 
+    cursor: pointer;
+    margin-top: 20px;
+    color: white;
+}
+.nav-box2{
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-left: 140px;
+    height: 10px;
+    width: 5px;
+}
+.location-text{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    font-size: 14px;
+}
+.pencil-icon{
+    margin-left: 10px;
+    
+}
+.nav-box3{
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-left: 180px;
+    height: 20px;
+}
+.profile{
+
+}
+.nav-box4{
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+}
+.camera-section{
+  
+   display: flex; 
+   align-items: center; 
+   justify-content: center;
+}
+.camera-photo{
+    background-image: url(phone\ image.webp);
+    background-size: cover;
+    height: 800px;
+    width: 1500px;
+}
+.ac-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ac-photo{
+    background-image: url(ac\ image.webp);
+    background-size: cover;
+    height: 800px;
+    width: 1500px;
+}
+.accessories-section{
+    display: flex;
+    justify-content: space-between;
+    display: inline-block;
+    align-items: center
+    flex-wrap:nowrap    
+
+}
+.accessories1{
+    background-image: url(accessoreis1.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: flex;
+    margin-left: 190px;
+    display: inline-block;
+    
+}
+.accessories2{
+    background-image: url(accessoreis2.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+    
+    
+}
+.accessories3{
+    background-image: url(accessoreis3.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+ 
+   
+}
+.accessories4{
+    background-image: url(accessoreis4.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+    
+    
+}
+.accessories5{
+    background-image: url(accessories5.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+   
+    
+}
+.accessories6{
+    background-image: url(accessoreis6.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+   
+    
+}
+.accessories7{
+    background-image: url(accessoreis7.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+  
+    
+}
+.accessories8{
+    background-image: url(accessoreis8.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+    
+    
+}
+.accessories9{
+    background-image: url(accessoreis9.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+   
+}
+.accessories10{
+    background-image: url(accessoreis10.webp);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    display: inline-block;
+    
+   
+}
+.item-name{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    font-size: 12px;
+    
+}
+.accessories1-name{
+    display: inline-block;
+    margin-left: 170px;
+}
+.accessories2-name{
+    display: inline-block;
+    margin-right: 40px;
+}
+.accessories3-name{
+    display: inline-block;
+    margin-right: 180px;
+}
+.accessories4-name{
+    display: inline-block;
+    margin-right: 200px; 
+}
+.accessories5-name{
+    display: inline-block;
+}
+.accessories6-name{
+    display: inline-block;
+}
+.accessories7-name{
+    display: inline-block;
+}
+.accessories8-name{
+    display: inline-block;
+}
+.accessories9-name{
+    display: inline-block;
+}
+.accessories10-name{
+    display: inline-block;
+}
+.bank-offers{
+    display: flex;
+    
+}
+.credit-offer{
+    background-image: url(creditimage.webp);
+    background-size: cover;
+    height: 200px;
+    width: 1000px;
+    margin-left: 40px;
+}
+.bank-photo{
+    background-image: url(bankimage.webp);
+    height: 200px;
+    width: 1000px;
+    margin-left: 40px;
+}
+.offer-text{
+    color: white;
+    margin-left: 40px;
+}
+.icici-bank{
+    background-image: url(icici\ image.webp);
+    height: 68px;
+    width: 1200px;
+    margin-left: 150px;
+    border-radius: 8px;
+}
+.new-text{
+    color: white;
+    margin-left: 40px;
+}
+.company-item{
+    display: inline-block;
+   
+}
+
+.Croma{
+    background-image: url(croma.webp);
+    background-size: cover;
+    height: 650px;
+    width: 450px;
+    margin-left: 40px;
+    display: inline-block;
+    border-radius: 8px;
+}
+.SONY{
+    background-image: url(sony.webp);
+    background-size: cover;
+    height: 650px;
+    width: 450px;
+    margin-left: 20px;
+    display: inline-block;
+    border-radius: 8px;
+
+}
+.Redmi{
+    background-image: url(redmi.webp);
+    background-size: cover;
+    height: 650px;
+    width: 450px;
+    margin-left: 20px;
+    display: inline-block;
+    border-radius: 8px;
+
+}
+.deal-text{
+    color: white;
+    margin-left: 40px;
+}
+.electronics-items{
+    display: flex;
+
+}
+.WATCH{
+    background-image: url(croma\ watch.webp);
+    display: inline-block;
+    height: 1500px;
+    width: 1500px;
+    border-radius: 8px;
+    margin-left: 20px;
+
+}
+.appliances-text{
+    color: white;
+    margin-left: 40px;
+}
+.photo{
+    background-image: url(electronic\ photo.webp);
+    height: 200px;
+    width: 1000px;
+    border-radius: 8px;
+    margin-left: 220px;
+}
+.lead-image{
+    background-image: url(headphone.webp);
+    background-size: cover;
+    height: 700px;
+    width:1500px;
+}
+.limited-text{
+    color: white;
+    margin-left: 40px;
+}
+.sale-image{
+    background-image: url(sale.webp);
+    height: 550px;
+    width: 1000px;
+    margin-left: 220px;
+}
+.collection-image{
+    background-image: url(collection.webp);
+    height: 235px;
+    width: 1050px;
+    margin-left: 200px;
+}
+.again-text{
+    color: white;
+    margin-left: 40px;
+}
+.coins-image{
+    background-image: url(purchases.webp);
+    height: 120px;
+    width: 1000px;
+    margin-left: 200px;
+}
+.eclusive-text{
+    color: white;
+    margin-left: 40px;
+}
+.deal-section{
+   
+    
+
+}
+.croma-collections{
+    background-image: url(image1.webp);
+    height: 600px;
+    width: 720px;
+    display: inline-block;
+    margin-left: 40px;
+
+}
+.Top-shelf{
+    background-image: url(image2.webp);
+    height: 600px;
+    width: 600px;
+    display: inline-block;
+
+}
+.Croma-express{
+    background-image: url(image3.webp);
+    height: 600px;
+    width: 700px;
+    display: inline-block;
+    margin-left: 40px;
+}
+.EMI-store{
+    background-image: url(image4.webp);
+    height: 600px;
+    width: 600px;
+    display: inline-block;
+    margin-left: 20px;
+
+}
+.mac-image{
+    background-image: url(mac\ image.webp);
+    height: 552px;
+    width: 1025px;
+    margin-left: 220px;
+    
+}
+.why-text{
+    color: white;
+    margin-left: 110px;
+}
+.tata-image{
+    background-image: url(tata\ image.webp);
+    height: 200px;
+    width: 1025px;
+    margin-left: 240px;
+}
+.symbol-section{
+    display:inline-block;
+}
+
+.apple-image{
+    background-image: url(apple.webp);
+    height: 500px;
+    width: 700px;
+    display: inline-block;
+    margin-left: 20px;
+}
+.bose-image{
+    background-image: url(bose.webp);
+    height: 500px;
+    width: 700px;
+    display: inline-block;
+    margin-left: 40px;
+}
+.croma-image{
+    background-image: url(cromas.webp);
+    height: 500px;
+    width: 700px;
+    display: inline-block;
+    margin-left:20px;
+
+}
+.dell-image{
+    background-image: url(dell.webp);
+    height: 500px;
+    width: 700px;
+    display: inline-block;
+    margin-left: 40px;
+
+}
+.footer{
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+.end{
+    width: 400px;
+   
+}
+.end-text{
+    color: white;
+}
+.email-text{
+    position: relative;
+    width: 100%;
+}
+.Email{
+    color: white;
+    height: 70px;
+    width: 280px;
+    margin-left: 100px;
+    border-radius: 8px;
+    background-color: white;
+    
+    padding-left: 10px;
+}
+.arrow-icon{
+    color: white;
+    position: absolute;
+    cursor: pointer;
+    
+    
+    
+}
+.icons{
+    height: 20px;
+    margin-left: 100px;
+}
+.youtube{
+    display: inline-block;
+    height: 20px;
+    color: white;
+}
+.fb{
+    display: inline-block;
+    height: 20px;
+    color: white;
+    margin-left: 20px;
+
+}
+.insta{
+    display: inline-block;
+    height: 20px;
+    color: white;
+    margin-left: 20px;
+}
+.linkedin{
+    display: inline-block;
+    height: 20px;
+    color: white;
+    margin-left: 20px;
+
+}
+.twitter{
+    display: inline-block;
+    height: 20px;
+    color: white;
+    margin-left: 20px;
+
+}
+.text-2{
+    height: 40px;
+    width: 60px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.vertical-line{
+    height: 10px;
+    width: 1px;
+    background-color:white;
+    display: inline-block;
+    margin-left:180px;
+}
+    
+.contt{
+    width: 40px;
+    height: 0px;
+    display: flex;
+  
+    margin-top: 20px;
+    margin-bottom: 400px;
+}
+.first-div{
+    height: 20px;
+    width: 200px;
+    font-weight: bolder;
+    font-size: 10px;
+    padding-left: 10px;
+    display: inline-block;
+    align-items: center;
+    margin-bottom: 280px;
+}
+.Useful{
+    margin-top: 60px;
+}
+.list{
+    width: 150px;
+    height: 15px;
+    color: white;
+    padding: 10px 0px 0px;
+    list-style:none;
+    font-size: 14.5px;
+    display: inline-block;
+    align-items: center;
+    margin-left: 550px;
+}
+.contt2{
+    height: 20px;
+    width: 200px;
+    display: inline-block;
+    margin-left: 80px;
+    margin-bottom: 250px;
+}
+.list1{
+    display: inline-block;
+    width: 180px;
+    height: 20px;
+    padding: 10px 0px 0px;
+    list-style: none;
+}
+.vertical-line2{
+    color: white;
+    height: 100px;
+    width:2px
+
+}
+.contt3{
+    height: 20px;
+    width: 200px;
+    display: inline-block;
+    margin-left: 80px;
+    margin-bottom: 250px;
+
+}
+.products{
+    margin-top: 60px;
+
+}
+.cont2{
+
+}
+.second-div{
+    height: 20px;
+    width: 200px;
+    font-weight: bolder;
+    font-size: 10px;
+    padding-left: 10px;
+    display: inline-block;
+    align-items: center;
+    margin-bottom: 280px;
+
+}
+.list2{
+    display: inline-block;
+    width: 180px;
+    height: 20px;
+    padding: 10px 0px 0px;
+    list-style: none;
+    font-size: 14px;
+
+}
+.contt4{
+    height: 20px;
+    width: 200px;
+    display: inline-block;
+    margin-left: 80px;
+    margin-bottom: 250px;
+}
+.list3{
+
+    display: inline-block;
+    width: 180px;
+    height: 20px;
+    padding: 10px 0px 0px;
+    list-style: none;
+    font-size: 16px;
+    
+   
+}
